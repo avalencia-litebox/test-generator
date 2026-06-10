@@ -1,0 +1,40 @@
+.main {
+  height: 100dvh;
+  background-color: rgb(101 218 124);
+  color: rgb(29 50 8);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+}
+
+.main h1 {
+  font-size: 188px;
+  font-weight: 400;
+  text-wrap: nowrap;
+
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  min-width: fit-content;
+}
+
+.scroll {
+  margin: 0 2em;
+}
+
+.scrollContent {
+  display: flex;
+  gap: 20px;
+  animation: scroll 15s infinite linear;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-25%);
+  }
+}
